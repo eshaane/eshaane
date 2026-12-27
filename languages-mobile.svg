@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="252" viewBox="0 0 340 252" role="img" aria-labelledby="title desc">
   <title id="title">Languages by commit</title>
-  <desc id="desc">Top five public languages: JavaScript 73.5%, Python 11.8%, TypeScript 9.8%, HTML 2.9%, Java 2.0%.</desc>
+  <desc id="desc">Top five public languages: JavaScript 73.5%, Python 11.8%, TypeScript 9.8%, HTML 2.9%, C# 2.0%.</desc>
   <style>
     text { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #5a4c53 }
     .card { fill: #fcf8f9; stroke: #eadde0 }
@@ -47,7 +47,7 @@
     <text class="share" text-anchor="end" x="320">2.9%</text>
   </g>
   <g transform="translate(0 225)">
-    <text x="20">Java</text>
+    <text x="20">C#</text>
     <use href="#track"/>
     <rect class="c4" x="119" y="-9" width="2.57" height="8" rx="4"/>
     <text class="share" text-anchor="end" x="320">2.0%</text>
