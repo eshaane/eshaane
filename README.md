@@ -1,15 +1,25 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=eshaane&label=Profile%20views&color=0e75b6&style=flat" alt="eshaane" /> </p>
+<p align="center">
+  <a href="https://e-e.me/"><img src="./banner.svg" width="100%" alt="Eshaan Emani"></a>
+</p>
 
-# About Me:
-<p align="left"> <a href="https://github.com/eshaane"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=eshaane&theme=discord" alt="eshaane" /></a> </p>
+<p align="center">
+  <strong>Full-stack developer and information security engineer</strong><br>
+  I'm exploring how distributed systems decide which requests to trust.
+</p>
 
-- 🤖 I’m currently working in **Stellar | Director of Information Security**
-- 🌱 I’m currently learning **DaVinci Resolve, BASH**
+<p align="center">
+  <a href="https://e-e.me/">Portfolio</a> /
+  <a href="https://e-e.me/exemplars/graphic-design">Design</a> /
+  <a href="https://e-e.me/exemplars/photography">Photos</a>
+</p>
 
-# Languages and Tools:
+<p align="center">
+  <img width="460" src="https://skillicons.dev/icons?i=ts,react,nextjs,py,java,cs,linux,docker,cloudflare,ai&amp;theme=dark" alt="TypeScript, React, Next.js, Python, Java, C#, Linux, Docker, Cloudflare and Adobe Illustrator">
+</p>
 
-[![My Skills](https://skillicons.dev/icons?i=ae,apple,arduino,arch,atom,autocad,azure,bash,blender,cs,cpp,cloudflare,css,debian,discordjs,docker,dotnet,eclipse,electron,firebase,flask,gcp,git,github,gitlab,go,gradle,grafana,heroku,html,idea,ai,java,js,kali,kubernetes,mongodb,mysql,netlify,nextjs,nginx,nodejs,npm,ps,pr,powershell,pycharm,py,raspberrypi,react,redhat,regex,replit,svg,tailwind,ts,ubuntu,vscode,visualstudio,webpack&theme=dark)](https://github.com/eshaane)
-
-# Statistics:
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=eshaane&show_icons=true&locale=en&theme=dark" alt="eshaane" /></p>
-<p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=eshaane&theme=dark" alt="eshaane" /></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="./languages-mobile.svg">
+    <img width="510" src="./languages.svg" alt="Languages by commit: JavaScript 73.5%, Python 11.8%, TypeScript 9.8%, HTML 2.9%, Java 2.0%">
+  </picture>
+</p>
