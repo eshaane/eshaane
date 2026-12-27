@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://e-e.me/">Portfolio</a> /
+  <a href="https://e-e.me/exemplars/technical">Engineering</a> /
   <a href="https://e-e.me/exemplars/graphic-design">Design</a> /
   <a href="https://e-e.me/exemplars/photography">Photos</a>
 </p>
