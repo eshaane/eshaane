@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="252" viewBox="0 0 340 252" role="img" aria-labelledby="title desc">
   <title id="title">Languages by commit</title>
-  <desc id="desc">Top five public languages: JavaScript 75.0%, TypeScript 10.0%, Python 9.5%, HTML 3.0%, C# 2.5%.</desc>
+  <desc id="desc">Top five public languages: JavaScript 82.4%, TypeScript 11.0%, HTML 3.3%, Java 2.2%, GDScript 1.1%.</desc>
   <style>
     text { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #5a4c53 }
     .card { fill: #fcf8f9; stroke: #eadde0 }
@@ -25,31 +25,31 @@
   <g transform="translate(0 77)">
     <text x="20">JavaScript</text>
     <use href="#track"/>
-    <rect class="c0" x="119" y="-9" width="98.25" height="8" rx="4"/>
-    <text class="share" text-anchor="end" x="320">75.0%</text>
+    <rect class="c0" x="119" y="-9" width="107.97" height="8" rx="4"/>
+    <text class="share" text-anchor="end" x="320">82.4%</text>
   </g>
   <g transform="translate(0 114)">
     <text x="20">TypeScript</text>
     <use href="#track"/>
-    <rect class="c1" x="119" y="-9" width="13.10" height="8" rx="4"/>
-    <text class="share" text-anchor="end" x="320">10.0%</text>
+    <rect class="c1" x="119" y="-9" width="14.40" height="8" rx="4"/>
+    <text class="share" text-anchor="end" x="320">11.0%</text>
   </g>
   <g transform="translate(0 151)">
-    <text x="20">Python</text>
-    <use href="#track"/>
-    <rect class="c2" x="119" y="-9" width="12.45" height="8" rx="4"/>
-    <text class="share" text-anchor="end" x="320">9.5%</text>
-  </g>
-  <g transform="translate(0 188)">
     <text x="20">HTML</text>
     <use href="#track"/>
-    <rect class="c3" x="119" y="-9" width="3.93" height="8" rx="4"/>
-    <text class="share" text-anchor="end" x="320">3.0%</text>
+    <rect class="c2" x="119" y="-9" width="4.32" height="8" rx="4"/>
+    <text class="share" text-anchor="end" x="320">3.3%</text>
+  </g>
+  <g transform="translate(0 188)">
+    <text x="20">Java</text>
+    <use href="#track"/>
+    <rect class="c3" x="119" y="-9" width="2.88" height="8" rx="4"/>
+    <text class="share" text-anchor="end" x="320">2.2%</text>
   </g>
   <g transform="translate(0 225)">
-    <text x="20">C#</text>
+    <text x="20">GDScript</text>
     <use href="#track"/>
-    <rect class="c4" x="119" y="-9" width="3.28" height="8" rx="4"/>
-    <text class="share" text-anchor="end" x="320">2.5%</text>
+    <rect class="c4" x="119" y="-9" width="1.44" height="8" rx="4"/>
+    <text class="share" text-anchor="end" x="320">1.1%</text>
   </g>
 </svg>

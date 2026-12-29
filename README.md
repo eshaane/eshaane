@@ -21,6 +21,6 @@
 <p align="center">
   <picture>
     <source media="(max-width: 540px)" srcset="./languages-mobile.svg">
-    <img width="510" src="./languages.svg" alt="Languages by commit: JavaScript 75.0%, TypeScript 10.0%, Python 9.5%, HTML 3.0%, C# 2.5%">
+    <img width="510" src="./languages.svg" alt="Languages by commit: JavaScript 82.4%, TypeScript 11.0%, HTML 3.3%, Java 2.2%, GDScript 1.1%">
   </picture>
 </p>
